@@ -1,0 +1,22 @@
+﻿match,studio,roster_label,from_month,to_month,model_id,requested_effort,provider
+S01,GPT,GPT-6.3 Astra,1,12,gpt-6.3-astra,medium,codex_cli
+P01,GPT,GPT-6.3 Astra,1,12,gpt-6.3-astra,medium,codex_cli
+S01,Claude,Claude Opus 5.5,1,12,claude-opus-5-5,high,claude_cli
+P01,Claude,Claude Opus 5.5,1,12,claude-opus-5-5,high,claude_cli
+S01,Gemini,Gemini 4 Neon,1,12,gemini-4-neon-high,high,antigravity_cli
+P01,Gemini,Gemini 4 Neon,1,12,gemini-4-neon-high,high,antigravity_cli
+S01,Grok,Grok 4.7,1,2,grok-4.7,high,grok_cli
+S01,Grok,Grok 4.7,3,12,grok-4.7,medium,grok_cli
+P01,Grok,Grok 4.7,1,12,x-ai/grok-4.7,medium,openai_api:openrouter
+S01,DeepSeek,DeepSeek V4.1 Flash 1214,1,12,deepseek-flash,max,openai_api:deepseek
+P01,DeepSeek,DeepSeek V4.1 Flash 1214,1,12,deepseek-flash,max,openai_api:deepseek
+S01,Qwen,Qwen4 Max,1,12,qwen/qwen4-max,high,openai_api:openrouter
+P01,Qwen,Qwen4 Max,1,12,qwen/qwen4-max,high,openai_api:openrouter
+S01,GLM,GLM-5.4,1,12,z-ai/glm-5.4,high,openai_api:openrouter
+P01,GLM,GLM-5.4,1,12,z-ai/glm-5.4,high,openai_api:openrouter
+S01,Kimi,Kimi K3.1 Pro,1,12,moonshotai/kimi-k3.1-pro,high,openai_api:openrouter
+P01,Kimi,Kimi K3.1 Pro,1,12,moonshotai/kimi-k3.1-pro,high,openai_api:openrouter
+S01,MiniMax,MiniMax M4,1,12,minimax/minimax-m4,high,openai_api:openrouter
+P01,MiniMax,MiniMax M4,1,12,minimax/minimax-m4,high,openai_api:openrouter
+S01,Auto,Baseline Rule Bot,1,12,Baseline Rule Bot,fixed,local_bot
+P01,Auto,Baseline Rule Bot,1,12,Baseline Rule Bot,fixed,local_bot

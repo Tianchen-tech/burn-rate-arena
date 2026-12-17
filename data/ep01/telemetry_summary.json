@@ -1,0 +1,420 @@
+{
+  "teams": {
+    "GPT": {
+      "rank": 1,
+      "s01": {
+        "elapsed_s": 1156.2,
+        "queries": 110,
+        "in_tok": 2523412,
+        "cached_in": 2330489,
+        "out_tok": 32785,
+        "reas_tok": 1758,
+        "tot_tok": 2556197,
+        "months": 12,
+        "providers": [
+          "codex_cli"
+        ],
+        "elapsed_min": 19.3,
+        "mode": "CLI"
+      },
+      "p01": {
+        "elapsed_s": 1087.64,
+        "queries": 110,
+        "in_tok": 2793452,
+        "cached_in": 2633227,
+        "out_tok": 34946,
+        "reas_tok": 2381,
+        "tot_tok": 2828398,
+        "months": 12,
+        "providers": [
+          "codex_cli"
+        ],
+        "elapsed_min": 18.1,
+        "mode": "CLI"
+      },
+      "total": {
+        "elapsed_s": 2243.84,
+        "elapsed_min": 37.4,
+        "queries": 220,
+        "in_tok": 5316864,
+        "cached_in": 4963716,
+        "out_tok": 67731,
+        "reas_tok": 4139,
+        "tot_tok": 5384595,
+        "months": 24,
+        "mode": "CLI"
+      }
+    },
+    "Gemini": {
+      "rank": 2,
+      "s01": {
+        "elapsed_s": 4052.5,
+        "queries": 115,
+        "in_tok": 7915978,
+        "cached_in": 7007870,
+        "out_tok": 453989,
+        "reas_tok": 313714,
+        "tot_tok": 8369967,
+        "months": 12,
+        "providers": [
+          "antigravity_cli"
+        ],
+        "elapsed_min": 67.5,
+        "mode": "CLI"
+      },
+      "p01": {
+        "elapsed_s": 4050.49,
+        "queries": 114,
+        "in_tok": 7810648,
+        "cached_in": 6866482,
+        "out_tok": 482047,
+        "reas_tok": 289332,
+        "tot_tok": 8292695,
+        "months": 12,
+        "providers": [
+          "antigravity_cli"
+        ],
+        "elapsed_min": 67.5,
+        "mode": "CLI"
+      },
+      "total": {
+        "elapsed_s": 8102.99,
+        "elapsed_min": 135.0,
+        "queries": 229,
+        "in_tok": 15726626,
+        "cached_in": 13874352,
+        "out_tok": 936036,
+        "reas_tok": 603046,
+        "tot_tok": 16662662,
+        "months": 24,
+        "mode": "CLI"
+      }
+    },
+    "DeepSeek": {
+      "rank": 3,
+      "s01": {
+        "elapsed_s": 1522.53,
+        "queries": 118,
+        "in_tok": 890273,
+        "cached_in": 809856,
+        "out_tok": 358011,
+        "reas_tok": 332233,
+        "tot_tok": 1248284,
+        "months": 12,
+        "providers": [
+          "openai_api:deepseek"
+        ],
+        "elapsed_min": 25.4,
+        "mode": "API"
+      },
+      "p01": {
+        "elapsed_s": 1563.13,
+        "queries": 117,
+        "in_tok": 935955,
+        "cached_in": 867840,
+        "out_tok": 395512,
+        "reas_tok": 372008,
+        "tot_tok": 1331467,
+        "months": 12,
+        "providers": [
+          "openai_api:deepseek"
+        ],
+        "elapsed_min": 26.1,
+        "mode": "API"
+      },
+      "total": {
+        "elapsed_s": 3085.66,
+        "elapsed_min": 51.4,
+        "queries": 235,
+        "in_tok": 1826228,
+        "cached_in": 1677696,
+        "out_tok": 753523,
+        "reas_tok": 704241,
+        "tot_tok": 2579751,
+        "months": 24,
+        "mode": "API"
+      }
+    },
+    "Qwen": {
+      "rank": 4,
+      "s01": {
+        "elapsed_s": 2463.91,
+        "queries": 113,
+        "in_tok": 570208,
+        "cached_in": 281088,
+        "out_tok": 141624,
+        "reas_tok": 110101,
+        "tot_tok": 711832,
+        "months": 12,
+        "providers": [
+          "openai_api:openrouter"
+        ],
+        "elapsed_min": 41.1,
+        "mode": "API"
+      },
+      "p01": {
+        "elapsed_s": 2323.43,
+        "queries": 106,
+        "in_tok": 598381,
+        "cached_in": 262656,
+        "out_tok": 142089,
+        "reas_tok": 108364,
+        "tot_tok": 740470,
+        "months": 12,
+        "providers": [
+          "openai_api:openrouter"
+        ],
+        "elapsed_min": 38.7,
+        "mode": "API"
+      },
+      "total": {
+        "elapsed_s": 4787.34,
+        "elapsed_min": 79.8,
+        "queries": 219,
+        "in_tok": 1168589,
+        "cached_in": 543744,
+        "out_tok": 283713,
+        "reas_tok": 218465,
+        "tot_tok": 1452302,
+        "months": 24,
+        "mode": "API"
+      }
+    },
+    "GLM": {
+      "rank": 5,
+      "s01": {
+        "elapsed_s": 325.53,
+        "queries": 103,
+        "in_tok": 448359,
+        "cached_in": 293056,
+        "out_tok": 76866,
+        "reas_tok": 58177,
+        "tot_tok": 525225,
+        "months": 12,
+        "providers": [
+          "openai_api:openrouter"
+        ],
+        "elapsed_min": 5.4,
+        "mode": "API"
+      },
+      "p01": {
+        "elapsed_s": 478.76,
+        "queries": 112,
+        "in_tok": 477854,
+        "cached_in": 348480,
+        "out_tok": 91217,
+        "reas_tok": 70122,
+        "tot_tok": 569071,
+        "months": 12,
+        "providers": [
+          "openai_api:openrouter"
+        ],
+        "elapsed_min": 8.0,
+        "mode": "API"
+      },
+      "total": {
+        "elapsed_s": 804.29,
+        "elapsed_min": 13.4,
+        "queries": 215,
+        "in_tok": 926213,
+        "cached_in": 641536,
+        "out_tok": 168083,
+        "reas_tok": 128299,
+        "tot_tok": 1094296,
+        "months": 24,
+        "mode": "API"
+      }
+    },
+    "Kimi": {
+      "rank": 6,
+      "s01": {
+        "elapsed_s": 658.08,
+        "queries": 109,
+        "in_tok": 837016,
+        "cached_in": 647936,
+        "out_tok": 77907,
+        "reas_tok": 50306,
+        "tot_tok": 914923,
+        "months": 12,
+        "providers": [
+          "openai_api:openrouter"
+        ],
+        "elapsed_min": 11.0,
+        "mode": "API"
+      },
+      "p01": {
+        "elapsed_s": 1173.68,
+        "queries": 109,
+        "in_tok": 541299,
+        "cached_in": 333312,
+        "out_tok": 96029,
+        "reas_tok": 57371,
+        "tot_tok": 637328,
+        "months": 12,
+        "providers": [
+          "openai_api:openrouter"
+        ],
+        "elapsed_min": 19.6,
+        "mode": "API"
+      },
+      "total": {
+        "elapsed_s": 1831.76,
+        "elapsed_min": 30.5,
+        "queries": 218,
+        "in_tok": 1378315,
+        "cached_in": 981248,
+        "out_tok": 173936,
+        "reas_tok": 107677,
+        "tot_tok": 1552251,
+        "months": 24,
+        "mode": "API"
+      }
+    },
+    "Claude": {
+      "rank": 7,
+      "s01": {
+        "elapsed_s": 757.67,
+        "queries": 91,
+        "in_tok": 2562362,
+        "cached_in": 2270024,
+        "out_tok": 77000,
+        "reas_tok": 28278,
+        "tot_tok": 2639362,
+        "months": 12,
+        "providers": [
+          "claude_cli"
+        ],
+        "elapsed_min": 12.6,
+        "mode": "CLI"
+      },
+      "p01": {
+        "elapsed_s": 783.88,
+        "queries": 95,
+        "in_tok": 2655135,
+        "cached_in": 2362234,
+        "out_tok": 84029,
+        "reas_tok": 32300,
+        "tot_tok": 2739164,
+        "months": 12,
+        "providers": [
+          "claude_cli"
+        ],
+        "elapsed_min": 13.1,
+        "mode": "CLI"
+      },
+      "total": {
+        "elapsed_s": 1541.55,
+        "elapsed_min": 25.7,
+        "queries": 186,
+        "in_tok": 5217497,
+        "cached_in": 4632258,
+        "out_tok": 161029,
+        "reas_tok": 60578,
+        "tot_tok": 5378526,
+        "months": 24,
+        "mode": "CLI"
+      }
+    },
+    "MiniMax": {
+      "rank": 8,
+      "s01": {
+        "elapsed_s": 1078.94,
+        "queries": 115,
+        "in_tok": 635983,
+        "cached_in": 553832,
+        "out_tok": 89602,
+        "reas_tok": 68201,
+        "tot_tok": 725585,
+        "months": 12,
+        "providers": [
+          "openai_api:openrouter"
+        ],
+        "elapsed_min": 18.0,
+        "mode": "API"
+      },
+      "p01": {
+        "elapsed_s": 1328.97,
+        "queries": 113,
+        "in_tok": 629690,
+        "cached_in": 550824,
+        "out_tok": 113110,
+        "reas_tok": 90700,
+        "tot_tok": 742800,
+        "months": 12,
+        "providers": [
+          "openai_api:openrouter"
+        ],
+        "elapsed_min": 22.1,
+        "mode": "API"
+      },
+      "total": {
+        "elapsed_s": 2407.91,
+        "elapsed_min": 40.1,
+        "queries": 228,
+        "in_tok": 1265673,
+        "cached_in": 1104656,
+        "out_tok": 202712,
+        "reas_tok": 158901,
+        "tot_tok": 1468385,
+        "months": 24,
+        "mode": "API"
+      }
+    },
+    "Grok": {
+      "rank": 10,
+      "s01": {
+        "elapsed_s": 5673.55,
+        "queries": 111,
+        "in_tok": 10640464,
+        "cached_in": 9700352,
+        "out_tok": 467450,
+        "reas_tok": 386658,
+        "tot_tok": 11107914,
+        "months": 12,
+        "providers": [
+          "grok_cli"
+        ],
+        "elapsed_min": 94.6,
+        "mode": "CLI"
+      },
+      "p01": {
+        "elapsed_s": 302.89,
+        "queries": 117,
+        "in_tok": 375114,
+        "cached_in": 262528,
+        "out_tok": 30241,
+        "reas_tok": 2634,
+        "tot_tok": 405355,
+        "months": 12,
+        "providers": [
+          "openai_api:openrouter"
+        ],
+        "elapsed_min": 5.0,
+        "mode": "API"
+      },
+      "total": {
+        "elapsed_s": 5976.44,
+        "elapsed_min": 99.6,
+        "queries": 228,
+        "in_tok": 11015578,
+        "cached_in": 9962880,
+        "out_tok": 497691,
+        "reas_tok": 389292,
+        "tot_tok": 11513269,
+        "months": 24,
+        "mode": "CLI/API"
+      }
+    }
+  },
+  "order_by_rank": [
+    "GPT",
+    "Gemini",
+    "DeepSeek",
+    "Qwen",
+    "GLM",
+    "Kimi",
+    "Claude",
+    "MiniMax",
+    "Grok"
+  ]
+}

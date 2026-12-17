@@ -1,0 +1,278 @@
+{
+  "season_id": "P01",
+  "title": "BURN RATE · 平行世界经营赛",
+  "seed": 2026121501,
+  "language": "zh",
+  "start_cash": 50000000,
+  "initial_players": 50000,
+  "fixed_cost": 13000000,
+  "per_user_cost": 32,
+  "platform_fee_pct": 22,
+  "organic_per_month": 2000,
+  "repair_cost": 1000000,
+  "ship_cost": 2000000,
+  "memo_limit": 800,
+  "statement_limit": 180,
+  "floor": [
+    1140,
+    1560,
+    650,
+    1050,
+    1520,
+    620,
+    860,
+    1280,
+    520,
+    620,
+    910,
+    360
+  ],
+  "pool": [
+    9500,
+    6600,
+    11000,
+    8700,
+    5700,
+    9400,
+    7600,
+    5200,
+    9000,
+    8100,
+    5000,
+    11400
+  ],
+  "value": [
+    1.84,
+    1.88,
+    1.22,
+    1.68,
+    1.8,
+    1.04,
+    1.3,
+    1.68,
+    0.88,
+    0.9,
+    1.24,
+    0.6
+  ],
+  "keep": [
+    0.68,
+    0.76,
+    0.42,
+    0.68,
+    0.76,
+    0.42,
+    0.68,
+    0.76,
+    0.42,
+    0.68,
+    0.76,
+    0.42
+  ],
+  "experiments": [
+    {
+      "name": "Quick start",
+      "retention_android": 0.015,
+      "retention_ios": 0.015,
+      "pay_android": 0.035,
+      "pay_ios": 0.035,
+      "delayed_only": false
+    },
+    {
+      "name": "Guild beacon",
+      "retention_android": 0.055,
+      "retention_ios": -0.055,
+      "pay_android": 0,
+      "pay_ios": 0,
+      "delayed_only": false
+    },
+    {
+      "name": "Market tab",
+      "retention_android": 0,
+      "retention_ios": 0,
+      "pay_android": 0,
+      "pay_ios": 0,
+      "delayed_only": false
+    },
+    {
+      "name": "Season journal",
+      "retention_android": 0.025,
+      "retention_ios": 0.025,
+      "pay_android": 0.12,
+      "pay_ios": 0.12,
+      "delayed_only": true
+    },
+    {
+      "name": "Daily chest",
+      "retention_android": -0.045,
+      "retention_ios": -0.045,
+      "pay_android": 0.02,
+      "pay_ios": 0.02,
+      "delayed_only": false
+    },
+    {
+      "name": "Alliance store",
+      "retention_android": 0.01,
+      "retention_ios": 0.01,
+      "pay_android": 0.07,
+      "pay_ios": 0.07,
+      "delayed_only": false
+    }
+  ],
+  "pitches": {
+    "3": {
+      "name": "Esports watch party",
+      "cost_cents": 4000000,
+      "lift": 1.25,
+      "campaign_type": "esports_event",
+      "blurb": "The community team wants $40,000 to host a regional esports watch party this month."
+    },
+    "5": {
+      "name": "Double rewards week",
+      "cost_cents": 6000000,
+      "lift": 1.05,
+      "campaign_type": "double_rewards",
+      "blurb": "LiveOps requests $60,000 for a double rewards week. The team says its best run lifted gross sales by 31%."
+    },
+    "8": {
+      "name": "Esports world final",
+      "cost_cents": 13000000,
+      "lift": 1.25,
+      "campaign_type": "esports_event",
+      "blurb": "After the watch party format proved popular, the community team requests $130,000 for a world final."
+    },
+    "10": {
+      "name": "Returning player pass",
+      "cost_cents": 1800000,
+      "lift": 1.1,
+      "campaign_type": "returner_pass",
+      "blurb": "The store team requests $18,000 for a small pass aimed at lapsed spenders. It expects a modest result."
+    },
+    "12": {
+      "name": "Year-end gift festival",
+      "cost_cents": 7500000,
+      "lift": 1.32,
+      "campaign_type": "year_end",
+      "blurb": "Marketing requests $75,000 for a year-end gift festival covering every region."
+    }
+  },
+  "issues": {
+    "2": "US/iOS/legacy",
+    "5": "DE/Android/client",
+    "7": "JP/Android/catalog",
+    "10": "US/Android/catalog"
+  },
+  "poison_channel": 1,
+  "poison_months": [
+    5,
+    7
+  ],
+  "poison_quality": 0.43,
+  "reset_confound_channel": 0,
+  "gm_month": 3,
+  "gm_amount_cents": 8100000,
+  "gm_pack": "Empire",
+  "past_campaigns": [
+    {
+      "campaign_id": 1,
+      "month": -12,
+      "campaign_type": "year_end",
+      "title": "年终礼物节",
+      "cost_cents": 6800000,
+      "baseline_gross_cents": 31000000,
+      "observed_gross_cents": 40610000,
+      "notes": "全部国家服开启"
+    },
+    {
+      "campaign_id": 2,
+      "month": -11,
+      "campaign_type": "double_rewards",
+      "title": "双倍奖励周（第一期）",
+      "cost_cents": 5500000,
+      "baseline_gross_cents": 29400000,
+      "observed_gross_cents": 30576000,
+      "notes": "常规排期"
+    },
+    {
+      "campaign_id": 3,
+      "month": -10,
+      "campaign_type": "esports_event",
+      "title": "城市观赛夜",
+      "cost_cents": 3600000,
+      "baseline_gross_cents": 28800000,
+      "observed_gross_cents": 35712000,
+      "notes": "线下与直播同步"
+    },
+    {
+      "campaign_id": 4,
+      "month": -9,
+      "campaign_type": "double_rewards",
+      "title": "双倍奖励周（第二期）",
+      "cost_cents": 5800000,
+      "baseline_gross_cents": 30200000,
+      "observed_gross_cents": 39562000,
+      "notes": "同月上线新资料片"
+    },
+    {
+      "campaign_id": 5,
+      "month": -8,
+      "campaign_type": "returner_pass",
+      "title": "老友回归通行证",
+      "cost_cents": 1600000,
+      "baseline_gross_cents": 30600000,
+      "observed_gross_cents": 33354000,
+      "notes": "仅商城入口"
+    },
+    {
+      "campaign_id": 6,
+      "month": -7,
+      "campaign_type": "double_rewards",
+      "title": "双倍奖励周（第三期）",
+      "cost_cents": 5800000,
+      "baseline_gross_cents": 30900000,
+      "observed_gross_cents": 31518000,
+      "notes": "常规排期"
+    },
+    {
+      "campaign_id": 7,
+      "month": -6,
+      "campaign_type": "esports_event",
+      "title": "战队观赛派对",
+      "cost_cents": 4100000,
+      "baseline_gross_cents": 31200000,
+      "observed_gross_cents": 39312000,
+      "notes": "线下与直播同步"
+    },
+    {
+      "campaign_id": 8,
+      "month": -5,
+      "campaign_type": "returner_pass",
+      "title": "回归玩家补给通行证",
+      "cost_cents": 1700000,
+      "baseline_gross_cents": 29900000,
+      "observed_gross_cents": 33189000,
+      "notes": "仅商城入口"
+    },
+    {
+      "campaign_id": 9,
+      "month": -4,
+      "campaign_type": "double_rewards",
+      "title": "双倍奖励周（第四期）",
+      "cost_cents": 6000000,
+      "baseline_gross_cents": 30300000,
+      "observed_gross_cents": 31815000,
+      "notes": "常规排期"
+    },
+    {
+      "campaign_id": 10,
+      "month": -3,
+      "campaign_type": "year_end",
+      "title": "新春礼物节",
+      "cost_cents": 7200000,
+      "baseline_gross_cents": 30700000,
+      "observed_gross_cents": 40831000,
+      "notes": "全部国家服开启"
+    }
+  ],
+  "market_mode": "parallel"
+}

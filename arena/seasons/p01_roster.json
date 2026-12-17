@@ -1,0 +1,154 @@
+{
+  "roster_id": "p01_10",
+  "description": "BURN RATE P01 · same ten seats and effort settings as S01; Grok moves from the Grok Build CLI to OpenRouter",
+  "defaults": {
+    "max_queries": 10,
+    "max_rows": 50,
+    "turn_timeout_s": 720,
+    "max_validation_retries": 2,
+    "cli_query_mode": "gateway"
+  },
+  "contestants": [
+    {
+      "name": "GPT",
+      "model_label": "GPT-6.3 Astra",
+      "effort": "medium",
+      "color": "#74d680",
+      "provider": "codex_cli",
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "medium",
+      "product_key": "Codex",
+      "binary": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+      "install_root": "/Applications/ChatGPT.app/Contents/Resources/codex-cli",
+      "profile_baseline": ".tools/profiles/codex",
+      "egress_allowlist": [
+        "chatgpt.com",
+        "ab.chatgpt.com",
+        "auth.openai.com"
+      ]
+    },
+    {
+      "name": "Claude",
+      "model_label": "Claude Opus 5.5",
+      "effort": "high",
+      "color": "#f4976c",
+      "provider": "claude_cli",
+      "model": "claude-opus-5-5",
+      "reasoning_effort": "high",
+      "product_key": "Claude Code",
+      "binary": ".tools/claude-code/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "install_root": ".tools/claude-code",
+      "profile_baseline": ".tools/profiles/claude",
+      "egress_allowlist": [
+        "api.anthropic.com"
+      ]
+    },
+    {
+      "name": "Gemini",
+      "model_label": "Gemini 4 Neon",
+      "effort": "high",
+      "color": "#56c4ff",
+      "provider": "antigravity_cli",
+      "model": "gemini-4-neon-high",
+      "reasoning_effort": "high",
+      "product_key": "Antigravity",
+      "binary": ".tools/antigravity-cli/bin/antigravity",
+      "install_root": ".tools/antigravity-cli",
+      "profile_baseline": ".tools/profiles/antigravity",
+      "egress_allowlist": [
+        "cloudcode-pa.googleapis.com",
+        "daily-cloudcode-pa.googleapis.com",
+        "oauth2.googleapis.com",
+        "www.googleapis.com",
+        "aicode.googleapis.com"
+      ]
+    },
+    {
+      "name": "Grok",
+      "model_label": "Grok 4.7",
+      "effort": "medium",
+      "color": "#e5e7eb",
+      "provider": "openai_api",
+      "api_vendor": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "model": "x-ai/grok-4.7",
+      "reasoning_effort": "medium",
+      "max_tokens": 16384
+    },
+    {
+      "name": "DeepSeek",
+      "model_label": "DeepSeek V4.1 Flash 1214",
+      "effort": "max",
+      "color": "#6c8cff",
+      "provider": "openai_api",
+      "api_vendor": "deepseek",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "model": "deepseek-flash",
+      "reasoning_effort": "max",
+      "thinking_enabled": true,
+      "max_tokens": 16384
+    },
+    {
+      "name": "Qwen",
+      "model_label": "Qwen4 Max",
+      "effort": "high",
+      "color": "#b983ff",
+      "provider": "openai_api",
+      "api_vendor": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "model": "qwen/qwen4-max",
+      "reasoning_effort": "high",
+      "max_tokens": 16384
+    },
+    {
+      "name": "GLM",
+      "model_label": "GLM-5.4",
+      "effort": "high",
+      "color": "#38e8c6",
+      "provider": "openai_api",
+      "api_vendor": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "model": "z-ai/glm-5.4",
+      "reasoning_effort": "high",
+      "max_tokens": 16384
+    },
+    {
+      "name": "Kimi",
+      "model_label": "Kimi K3.1 Pro",
+      "effort": "high",
+      "color": "#ff7eb6",
+      "provider": "openai_api",
+      "api_vendor": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "reasoning_effort": "high",
+      "max_tokens": 16384
+    },
+    {
+      "name": "MiniMax",
+      "model_label": "MiniMax M4",
+      "effort": "high",
+      "color": "#f9c560",
+      "provider": "openai_api",
+      "api_vendor": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "model": "minimax/minimax-m4",
+      "reasoning_effort": "high",
+      "max_tokens": 16384
+    },
+    {
+      "name": "Auto",
+      "model_label": "Baseline Rule Bot",
+      "effort": "fixed",
+      "color": "#9b9eae",
+      "provider": "local_bot",
+      "bot_style": "baseline"
+    }
+  ]
+}

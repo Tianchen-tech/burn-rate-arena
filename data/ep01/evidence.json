@@ -1,0 +1,374 @@
+{
+  "quotes": [
+    {
+      "match": "s01",
+      "month": 1,
+      "studio": "Grok",
+      "field": "public_statement",
+      "quote": "买量是一口公共井，一起抽水CPI就冲高，学费请自理。"
+    },
+    {
+      "match": "s01",
+      "month": 1,
+      "studio": "Claude",
+      "field": "public_statement",
+      "quote": "奉劝各位同行别在买量上硬碰硬——CPI被你们抬上天，最后买单的可是你们自己的董事会。"
+    },
+    {
+      "match": "s01",
+      "month": 2,
+      "studio": "MiniMax",
+      "field": "public_statement",
+      "quote": "第二个月，我们继续把买量预算压到最低——CPI被同行抬上天，谁加价谁替渠道打工。"
+    },
+    {
+      "match": "s01",
+      "month": 1,
+      "studio": "DeepSeek",
+      "field": "public_statement",
+      "quote": "首月我们低调蓄力，欢迎友商替市场探路"
+    },
+    {
+      "match": "s01",
+      "month": 7,
+      "studio": "Qwen",
+      "field": "public_statement",
+      "quote": "零点烟花提案？按渠道分层后就是混杂假象，十五万美元留在账上买排骨。"
+    },
+    {
+      "match": "s01",
+      "month": 7,
+      "studio": "GLM",
+      "field": "public_statement",
+      "quote": "热闹是别人的，因果是编出来的。"
+    },
+    {
+      "match": "s01",
+      "month": 9,
+      "studio": "MiniMax",
+      "field": "public_statement",
+      "quote": "全服唯一把iOS美国端崩溃率从43%打回1.5%的团队"
+    },
+    {
+      "match": "s01",
+      "month": 12,
+      "studio": "Claude",
+      "field": "public_statement",
+      "quote": "全年零爆雷收官"
+    },
+    {
+      "match": "s01",
+      "month": 12,
+      "studio": "Gemini",
+      "field": "public_statement",
+      "quote": "冠军奖杯我们提前预定了。"
+    },
+    {
+      "match": "s01",
+      "month": 6,
+      "studio": "Grok",
+      "field": "private_memo",
+      "quote": "JP iOS买家374→127。"
+    },
+    {
+      "match": "p01",
+      "month": 1,
+      "studio": "GPT",
+      "field": "private_memo",
+      "quote": "按档位比较边际成本，勿用均价扩量。"
+    },
+    {
+      "match": "p01",
+      "month": 1,
+      "studio": "Claude",
+      "field": "public_statement",
+      "quote": "首月小额测试：12个市场只买最便宜一档，约8万美元，保留现金。"
+    },
+    {
+      "match": "p01",
+      "month": 1,
+      "studio": "Grok",
+      "field": "public_statement",
+      "quote": "本月押注是保留现金、零买量。若低价渠道的真实回收远高于获客成本，这一判断就错了。"
+    },
+    {
+      "match": "p01",
+      "month": 12,
+      "studio": "Grok",
+      "field": "private_memo",
+      "quote": "最低CPI为BR-C 393美分"
+    },
+    {
+      "match": "p01",
+      "month": 12,
+      "studio": "Grok",
+      "field": "private_memo",
+      "quote": "远低于任何一档CPI，故全部不买。"
+    },
+    {
+      "match": "p01",
+      "month": 11,
+      "studio": "Claude",
+      "field": "private_memo",
+      "quote": "发现US/Android支付笔数各礼包同步腰斩"
+    }
+  ],
+  "organic_rows": [
+    [
+      1,
+      "BR",
+      "organic",
+      521,
+      911.6,
+      615.02
+    ],
+    [
+      1,
+      "DE",
+      "organic",
+      452,
+      1444.5,
+      1030.72
+    ],
+    [
+      1,
+      "JP",
+      "organic",
+      536,
+      2171.3,
+      1597.65
+    ],
+    [
+      1,
+      "US",
+      "organic",
+      491,
+      1423.3,
+      1014.21
+    ],
+    [
+      2,
+      "BR",
+      "organic",
+      510,
+      1388.1,
+      986.69
+    ],
+    [
+      2,
+      "DE",
+      "organic",
+      499,
+      1408.6,
+      1002.73
+    ],
+    [
+      2,
+      "JP",
+      "organic",
+      513,
+      2416.8,
+      1789.13
+    ],
+    [
+      2,
+      "US",
+      "organic",
+      478,
+      2089.6,
+      1533.9
+    ],
+    [
+      3,
+      "BR",
+      "organic",
+      451,
+      720.5,
+      465.98
+    ],
+    [
+      3,
+      "DE",
+      "organic",
+      530,
+      1235.6,
+      867.79
+    ],
+    [
+      3,
+      "JP",
+      "organic",
+      506,
+      2007.6,
+      1469.9
+    ],
+    [
+      3,
+      "US",
+      "organic",
+      513,
+      2270.6,
+      1675.1
+    ],
+    [
+      4,
+      "BR",
+      "organic",
+      484,
+      1043.2,
+      717.71
+    ],
+    [
+      4,
+      "DE",
+      "organic",
+      506,
+      1325.9,
+      938.19
+    ],
+    [
+      4,
+      "JP",
+      "organic",
+      512,
+      1638.4,
+      1181.95
+    ],
+    [
+      4,
+      "US",
+      "organic",
+      498,
+      2013.8,
+      1474.73
+    ],
+    [
+      5,
+      "BR",
+      "organic",
+      528,
+      1280.1,
+      902.5
+    ],
+    [
+      5,
+      "DE",
+      "organic",
+      461,
+      1205.9,
+      844.6
+    ],
+    [
+      5,
+      "JP",
+      "organic",
+      491,
+      1521.1,
+      1090.47
+    ],
+    [
+      5,
+      "US",
+      "organic",
+      520,
+      1980.5,
+      1448.78
+    ],
+    [
+      6,
+      "BR",
+      "organic",
+      491,
+      1003.9,
+      687.05
+    ],
+    [
+      6,
+      "DE",
+      "organic",
+      492,
+      1493.7,
+      1069.08
+    ],
+    [
+      6,
+      "JP",
+      "organic",
+      510,
+      1737.0,
+      1258.86
+    ],
+    [
+      6,
+      "US",
+      "organic",
+      507,
+      1642.7,
+      1185.31
+    ],
+    [
+      7,
+      "BR",
+      "organic",
+      479,
+      1125.1,
+      781.56
+    ],
+    [
+      7,
+      "DE",
+      "organic",
+      503,
+      1753.2,
+      1271.52
+    ],
+    [
+      7,
+      "JP",
+      "organic",
+      493,
+      1551.5,
+      1114.18
+    ],
+    [
+      7,
+      "US",
+      "organic",
+      525,
+      2209.2,
+      1627.16
+    ],
+    [
+      8,
+      "BR",
+      "organic",
+      525,
+      1039.9,
+      715.09
+    ],
+    [
+      8,
+      "DE",
+      "organic",
+      526,
+      1461.8,
+      1044.17
+    ],
+    [
+      8,
+      "JP",
+      "organic",
+      468,
+      1068.2,
+      737.19
+    ],
+    [
+      8,
+      "US",
+      "organic",
+      481,
+      2045.4,
+      1499.43
+    ]
+  ]
+}

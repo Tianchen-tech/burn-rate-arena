@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burn Rate · CEO Arena</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b0d11;color:#f3f4fa;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;--green:#c0fa58;--mute:#a2a9b8;--line:#2a2e36;--panel:#15181e;--orange:#ff8455;--red:#ff6b6b;--cyan:#56c4ff}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}button:focus-visible{outline:2px solid var(--green);outline-offset:3px}button:disabled{opacity:.33;cursor:default}button:hover:not(:disabled){filter:brightness(1.22)}.shell{max-width:1660px;margin:auto;padding:0 3.2vw 28px}.row,header,.line,.tab,.brand,.split,.pill,.headline,.controls,.timeline,.section{display:flex;align-items:center}.split,header,.section,.line{justify-content:space-between}header{height:74px;border-bottom:1px solid var(--line)}.brand{gap:12px;font-size:23px;font-weight:950;font-style:italic;letter-spacing:-1.2px}.brand svg{width:37px}.badge,.tiny,.number,.axis,.label,.month,.cell b,.rankno,small,.eyebrow{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-variant-numeric:tabular-nums}.badge,.tiny,.label,small,.eyebrow{font-size:11px;letter-spacing:.5px}.badge,.label,.muted,.tiny,small{color:var(--mute)}.badge{border:1px solid #383e48;padding:4px 9px;border-radius:5px;font-style:normal;font-weight:600;letter-spacing:.6px}.tools{gap:12px}.tools button,.tab button,.smallbtn{padding:6px 11px;border-radius:6px;border:1px solid #303541;font-size:12px;font-weight:600}.tools button:hover,.smallbtn:hover{background:#272c36}.eyebrow{font-weight:700;color:var(--green);letter-spacing:1.8px}.headline{gap:22px;margin:23px 0 20px;justify-content:space-between}.headline h1{font-size:clamp(23px,2.45vw,38px);margin:4px 0 0;line-height:1.3;letter-spacing:-.9px}.tally{gap:30px}.tally b{display:block;font-size:22px;font-weight:660;line-height:1.3}.controls{gap:8px}.controls button{height:34px;min-width:34px;border-radius:7px;background:#272b33;font-size:17px}.controls #play{background:var(--green);color:#13160f;font-weight:800;min-width:43px}.controls #speed{font:600 12px ui-monospace,monospace}.timeline{background:var(--panel);border:1px solid var(--line);border-radius:12px;gap:20px;padding:12px 16px;margin-bottom:16px}.months{display:grid;grid-template-columns:repeat(12,1fr);width:100%;gap:5px}.month{position:relative;color:#838b9b;font-size:12px;font-weight:600;border-radius:5px;padding:8px 0;background:#20232a}.month.done{color:#cfef9d;background:#283124}.month.current{color:#111606;background:var(--green)}.grid{display:grid;grid-template-columns:1.02fr 1.48fr 1.03fr;gap:16px;align-items:start}.panel{border:1px solid var(--line);border-radius:14px;background:var(--panel);min-width:0;overflow:hidden}.stack{display:grid;gap:16px;min-width:0}.section{padding:16px 17px 12px;gap:8px}.section h2{font-size:16px;font-weight:700;letter-spacing:-.3px;margin:0}.tab{gap:2px;background:#0f1116;border-radius:7px;padding:3px}.tab button{color:var(--mute);border:none;white-space:nowrap;padding:4px 9px}.tab button.active{color:#fff;background:#30343e}.pill{gap:7px}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;display:inline-block}.rank{width:100%;display:grid;grid-template-columns:21px 35px 1fr auto;gap:9px;text-align:left;align-items:center;border-top:1px solid #242932;min-height:56px;padding:9px 16px;position:relative}.rank.chosen{background:linear-gradient(90deg,color-mix(in srgb,var(--c) 12%,transparent),transparent);box-shadow:inset 3px 0 var(--c)}.rank:hover,.post:hover{background-color:#20242d}.rankno{text-align:left;color:var(--mute);font-size:13px}.bot{display:block;flex:none}.rank b{font-size:14px;font-weight:650}.rank .number{text-align:right;font-size:14px;letter-spacing:-.45px;font-weight:650}.rank span small{display:block;font-size:10.5px;margin-top:1px;letter-spacing:0;font-weight:400}.money{font-variant-numeric:tabular-nums}.pos{color:#a9e66c}.neg{color:#ff9079}.stamp{border:1.5px solid #f1776d;color:#ff8074;font:800 10px ui-monospace,monospace;transform:rotate(-6deg);border-radius:4px;padding:3px 5px}.out{opacity:.68}.note{padding:10px 16px;font-size:11px;line-height:1.6;color:var(--mute);border-top:1px solid var(--line)}#plot{display:block;width:100%;height:auto}.axis{fill:#9099aa;font-size:11px}.chartkey{padding:0 17px 3px;gap:7px;font-size:12px}.chartkey b{margin-left:auto;font-size:17px}.chartkey i{height:8px;width:8px;border-radius:50%}.chart{padding:0 8px 8px}.chart .section{padding-inline:9px}.chart text{font-variant-numeric:tabular-nums}.heat{display:grid;grid-template-columns:40px repeat(3,1fr);align-items:center;gap:5px;padding:0 16px 12px}.cell{padding:7px 3px;border:1px solid #ffffff0a;border-radius:6px;text-align:center;transition:background .3s}.cell b{font-size:15px;letter-spacing:-.5px}.cell small{display:block;font-size:10px;color:#ece4d8}.cell.selected{outline:1px solid #ffcf9c;outline-offset:1px}.heat .label{text-align:center;font-size:10.5px;letter-spacing:0}.heat .country{text-align:left;font-weight:700;font-size:13px;color:#dce1ed}.marketinfo{min-height:39px}.avatarhead{display:flex;align-items:center;gap:11px;padding:15px 16px}.avatarhead b{font-size:18px}.avatarhead .muted{font-size:12px}.deskbtns{margin-left:auto;display:flex;gap:6px}.quote{margin:0 15px 14px;padding:12px 13px;border-radius:8px;background:#22262e;font-size:14px;line-height:1.6;min-height:80px;overflow-wrap:anywhere;white-space:pre-wrap}.private{background:#2f241f;color:#ffccaf}.kpis{padding:0 16px 14px;display:grid;grid-template-columns:1fr 1fr;gap:11px}.kpis .label{display:block}.kpis b{font-size:15px}.kpis .number{font-size:14px}.statement{width:100%;text-align:left;display:flex;gap:10px;padding:11px 16px;border-top:1px solid var(--line);line-height:1.5;overflow-wrap:anywhere}.statement b{font-size:12px;display:block;margin-bottom:2px}.statement span{font-size:12px;color:#c7ccda}.wall{max-height:180px;overflow:auto;scrollbar-color:#454b55 transparent}.ticker{padding:0 16px 14px}.event{display:grid;grid-template-columns:8px 1fr auto;align-items:center;gap:9px;padding:9px 0;border-top:1px solid var(--line);font-size:12px;text-align:left;width:100%}.event i{width:7px;height:7px;border-radius:50%}.event b{font-size:12px}.event .number{font-size:12px}.event.trap span{color:#ffb3a7}.footer{display:flex;justify-content:space-between;gap:12px;padding:17px 2px 0;font-size:11px;color:#8e96a5}.legend{display:flex;align-items:center;gap:5px}.legend i{display:block;width:45px;height:6px;background:linear-gradient(90deg,#283849,#db5929);border-radius:9px}dialog{color:#ebecf2;border:1px solid #454952;background:#181b22;border-radius:14px;padding:24px;width:min(680px,94%);max-height:86vh;overflow:auto;line-height:1.65}dialog::backdrop{background:#010309bb}dialog h2{margin:0 0 12px}dialog p{color:#bec6d1}dialog button{float:right}.sqlbox{background:#0d1016;border:1px solid #2b313d;border-radius:8px;padding:10px 12px;margin:8px 0;font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-size:12px}.sqlbox pre{margin:6px 0 0;white-space:pre-wrap;word-break:break-word;color:#d6e4ff}.sqlmeta{display:flex;justify-content:space-between;font-size:11px;color:var(--mute)}.oktag{color:#a9e66c}.errtag{color:#ff8074}@media(min-width:1550px){.rank{min-height:65px}.wall{max-height:220px}}@media(max-width:1140px){.shell{padding-inline:2%}.grid{gap:10px;grid-template-columns:1fr 1.25fr 1fr}.stack{gap:10px}.rank{padding-inline:10px;gap:6px;grid-template-columns:16px 31px 1fr auto}.rank .number{font-size:13px}.tally{gap:15px}.tally b{font-size:18px}}@media(max-width:960px){.grid{grid-template-columns:1fr 1.3fr}.grid>.stack:last-child{grid-column:1/-1;grid-template-columns:1fr 1fr}.timeline{flex-wrap:wrap;gap:10px}.tally{display:none}.months{gap:3px}.month{font-size:11px}.headline{margin:15px 0}.tools .tiny{display:none}}@media(max-width:660px){.shell{padding:0 12px 15px}header{height:61px}.brand{font-size:19px;gap:7px}.brand svg{width:28px}.badge{display:none}.grid,.grid>.stack:last-child{display:flex;flex-direction:column}.grid>.stack,.grid>.panel,.stack .panel{width:100%}.grid>.stack:nth-child(2){order:-1}.grid>.stack:last-child{grid-column:auto}.timeline{padding:10px}.months{grid-template-columns:repeat(6,1fr)}.month{padding:5px}.headline h1{font-size:24px}.rank{padding-inline:16px}.footer{flex-direction:column}.rank .number{font-size:15px}.controls{width:100%}.controls #speed{margin-left:auto}.section h2{font-size:15px}.tools{gap:5px}.tools button{padding:6px 8px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<div class="shell">
+<header><div class="brand"><svg viewBox="0 0 40 34" fill="#c0fa58"><path d="M0 32 11 2h8L8 32zm12 0L23 2h15L25 16h11L14 34l7-13h-4l8-12h-1L16 32z"/></svg>BURN RATE<span class="badge" id="seasonbadge">CEO ARENA</span></div><div class="tools row"><span class="tiny" id="type"></span><button id="lang">EN</button><button id="rules"></button></div></header>
+<div class="headline"><div><div class="eyebrow" id="chapter"></div><h1 id="title"></h1></div><div class="row tally" id="tally"></div></div>
+<div class="timeline"><div class="controls"><button id="reset" title="Restart [Home]">↤</button><button id="prev" title="Previous [←]">‹</button><button id="play" title="Play / Pause [Space]">▶</button><button id="next" title="Next [→]">›</button><button id="speed">1×</button></div><div class="months" id="months"></div></div>
+<main class="grid">
+<section class="panel"><div class="section"><h2 id="ranktitle"></h2><span class="tiny" id="rankunit"></span></div><div id="ranks"></div><div class="note" id="ranknote"></div></section>
+<div class="stack"><section class="panel chart"><div class="section"><h2 id="trendtitle"></h2><div class="tab" id="metrics"></div></div><div class="row chartkey" id="key"></div><div id="chart"></div></section>
+<section class="panel"><div class="section"><h2 id="heattitle"></h2><span class="legend tiny" id="legend"></span></div><div class="heat" id="heat"></div><div class="note marketinfo" id="marketinfo"></div></section>
+</div>
+<div class="stack"><section class="panel"><div class="section"><h2 id="desktitle"></h2><div class="tab" id="mode"></div></div><div id="desk"></div><div class="wall" id="wall"></div></section>
+<section class="panel"><div class="section"><h2 id="newstitle"></h2><span class="tiny" id="newsmonth"></span></div><div class="ticker" style="max-height:195px;overflow:auto" id="news"></div></section></div>
+</main>
+<div class="footer"><span id="foot"></span><span id="seed"></span></div>
+</div>
+<dialog id="info"><button class="smallbtn" onclick="this.parentElement.close()">×</button><div id="detail"></div></dialog>
+<script>
+const season=/*SEASON*/;
+const $=s=>document.getElementById(s), teams=Object.fromEntries(season.teams.map((t,i)=>[t.name,{...t,i}]));
+const parallel=season.market_mode==='parallel';
+const hasAI=season.teams.some(t=>t.model_label)||season.rounds.some(x=>x.rows.some(y=>!y.scripted));
+let en=false,cur=Math.min(hasAI?season.rounds.length-1:5,season.rounds.length-1),picked=teams['Echo']?'Echo':season.rounds[cur].rows[0].name,metric='value',privateView=false,cell=teams['Echo']?10:1,speed=1,timer;
+const tr=(zh,eng)=>en?eng:zh, esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const money=x=>(x<0?'−':'')+'$'+(Math.abs(x)/100).toLocaleString('en-US',{maximumFractionDigits:0});
+const compact=x=>(x<0?'−':'')+'$'+(Math.abs(x)>=1e8?(Math.abs(x)/1e8).toFixed(2)+'M':(Math.abs(x)/1e5).toFixed(1)+'k');
+const num=x=>x.toLocaleString('en-US'), pct=x=>Math.round(100*x)+'%', mn=x=>'M'+String(x).padStart(2,'0');
+const team=n=>teams[n],color=n=>team(n).color;
+const styles=['数据派','激进买量','现金为王','逆向抄底','全量上线','追涨派','押注搜索','排障优先','活动狂热','固定策略'];
+function subtitle(n){
+ const t=team(n);
+ if(t.model_label)return t.model_label+(t.effort?' · '+t.effort:'');
+ return tr(styles[t.i]||t.style,t.style);
+}
+function bot(n,size=34){
+ const t=team(n),i=t.i,c=t.color;
+ const mouths=['M14 25h12','M15 26l5-3 5 3','M16 23q4 5 8 0','M16 26l8-3'];
+ const eye=i%3===0?'<path d="M10 16l6 2-6 2m20-4-6 2 6 2" fill="none" stroke="'+c+'" stroke-width="2"/>':i%3===1?'<path d="M10 15l7 3-7 1zm20 0-7 3 7 1z" fill="'+c+'"/>':'<g fill="'+c+'"><rect x="11" y="15" width="4" height="6" rx="2"/><rect x="25" y="15" width="4" height="6" rx="2"/></g>';
+ return '<svg class="bot" width="'+size+'" height="'+size+'" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="'+c+'" opacity=".14"/><path fill="'+c+'" d="'+(i%2?'M7 13 9 4 15 10H25L31 4 33 13Z':'M17 12V6H14V4H26V6H23V12Z')+'"/><rect x="4" y="9" width="32" height="22" rx="'+(5+i%5)+'" fill="'+c+'"/><rect x="7" y="13" width="26" height="10" rx="4" fill="#13171c"/>'+eye+'<path d="'+mouths[i%4]+'" fill="none" stroke="#15191b" stroke-width="1.8" stroke-linecap="round"/><path d="M12 32h16l4 5H8Z" fill="'+c+'" opacity=".6"/></svg>'
+}
+function tabs(id,items,sel,fn){
+ $(id).innerHTML=items.map(([k,v])=>'<button data-v="'+k+'" class="'+(sel===k?'active':'')+'" aria-pressed="'+(sel===k)+'">'+v+'</button>').join('');
+ for(let b of $(id).children)b.onclick=()=>fn(b.dataset.v)
+}
+function chart(){
+ const history=season.rounds.slice(0,cur+1),rows=history.flatMap(m=>m.rows.filter(r=>!r.bankrupt||r.bankrupt===m.month));
+ const vals=rows.map(x=>x[metric]);const lo=Math.floor(Math.min(...vals)/25000000)*25000000,hi=Math.ceil(Math.max(...vals)/25000000)*25000000;
+ const x=i=>58+i*400/11,y=v=>18+172*(hi-v)/Math.max(1,hi-lo);
+ let svg='<svg id="plot" viewBox="0 0 486 224" role="img" aria-label="Monthly history">';
+ for(let i=0;i<5;i++){
+  let v=lo+(hi-lo)*i/4;
+  svg+='<path d="M58 '+y(v)+'H466" stroke="#2b3039" stroke-dasharray="3 3"/><text class="axis" x="51" y="'+(y(v)+3)+'" text-anchor="end">'+(v/1e8).toFixed(2)+'m</text>'
+ }
+ for(let i=0;i<12;i++)svg+='<text x="'+x(i)+'" y="211" text-anchor="middle" class="axis" style="fill:'+(i===cur?'#c0fa58':'#9099aa')+'">'+(i+1)+'</text>';
+ svg+='<path d="M'+x(cur)+' 14V193" stroke="#9ba5ba" stroke-opacity=".5"/>';
+ for(let t of [...season.teams].sort((a,b)=>(a.name===picked)-(b.name===picked))){
+  const active=t.name===picked,points=history.map(m=>m.rows.find(r=>r.name===t.name)).filter((r,i)=>r&&(!r.bankrupt||r.bankrupt===i+1));
+  svg+='<g opacity="'+(active?1:.48)+'"><polyline points="'+points.map((r,i)=>x(i)+','+y(r[metric])).join(' ')+'" stroke="'+t.color+'" stroke-width="'+(active?3.5:1.6)+'" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
+  points.forEach((r,i)=>{if(active||i===points.length-1)svg+='<circle cx="'+x(i)+'" cy="'+y(r[metric])+'" r="'+(active?3.5:2.6)+'" fill="'+t.color+'" stroke="#17191d"><title>'+esc(t.name+' · '+mn(i+1)+' · '+money(r[metric]))+'</title></circle>'});
+  svg+='</g>'
+ }
+ $('chart').innerHTML=svg+'</svg>';
+ $('plot').onclick=e=>{const b=e.currentTarget.getBoundingClientRect();jump(Math.round(((e.clientX-b.left)/b.width*486-58)*11/400))}
+}
+function say(p,memo=false){
+ const d=p.decision,raw=memo?d.private_memo:d.public_statement;
+ if(en||!p.scripted||season.language==='zh')return esc(raw);
+ const opening=p.cash-p.profit;
+ if(memo){
+  const ads=Object.values(d.bids).reduce((v,n)=>v+n,0);
+  return '月初现金 '+money(opening)+'。'+(opening<25000000?'现金告急，可能撑不过下个月。':'')+'投放上限 '+money(ads)+'。'+(d.repairs.length?'排查 '+esc(d.repairs.join('、'))+'。':'本月不排障。')+(p.experiment?'实验'+({wait:'继续观察',cut:'终止',both:'全量上线',ios:'只推 iOS',android:'只推 Android'}[d.experiment])+'。':'')+(d.approve?'批准运营预算。':'')
+ }
+ const i=team(p.name).i;
+ if(raw.startsWith('Cash is only'))return '现金只是一个数字。我们的战略转型完全符合预期。';
+ if(raw.startsWith('We led'))return '上月流水第一，'+esc(raw.split(' at ')[1].split('.')[0])+'。谁想来挑战一下？';
+ if(raw===season.rounds[0].rows.find(r=>r.name===p.name).decision.public_statement)return ['先看回款，再谈扩张。','第一波流量，我全要。','账上有钱，心里不慌。','最冷清的渠道才有便宜货。','能上线的功能，今天就上。','市场往哪走，我就往哪投。','用户主动搜我们，比曝光更值钱。','先保证每一笔钱都能到账。','开服第一天就办庆典！','按计划执行，全年不变。'][i]||esc(raw);
+ const lead=season.rounds[Math.max(0,(p.bankrupt||cur+1)-2)].rows.filter(r=>!r.bankrupt).sort((a,b)=>b.gross-a.gross)[0].name;
+ return [lead+' 拿流水第一没关系，我们只买会回来的玩家。',lead+'，先在榜首拍张照吧。下个月我要来抢人了。','同行都在抢量。我们的现金等得起。',lead+' 的赛道太挤了，我们去捡便宜。','六个实验，一条原则。先发版再说。',lead+' 能出这个价，我们也能。','别人追曝光，我们等玩家主动找上门。','先把漏钱的地方堵上，再和 '+lead+' 比流水。','活动照办，排场绝不能输。','预算没变，打法没变，我们还在。'][i]||esc(raw)
+}
+function translateEvent(msg){
+ if(en)return esc(msg);
+ return esc(msg
+  .replace('Closed below zero','💥 现金耗尽 · 破产')
+  .replace('Fell for trap: ','💀 踩雷：')
+  .replace('Shipped toxic/split ','⚠️ 盲推毒/分裂实验 ')
+  .replace(' to BOTH',' 全量上线')
+  .replace('Repaired ','🔥 精准修复 ')
+  .replace('Funded ','批准活动 ')
+  .replace('paid installs','付费获客')
+  .replace('Best monthly result','本月净收益最高')
+  .replace('Shipped ','🚀 精准发布 ')
+  .replace('Midnight golden hour','零点黄金一小时')
+  .replace('Midnight rush','零点冲榜')
+  .replace('Storewide flash','全服限时闪购')
+  .replace('Flash sale','限时折扣')
+  .replace('Guild rally','公会集结回归赛')
+  .replace('Guild reunion','公会重聚')
+  .replace('Creator challenge','主播挑战周')
+  .replace('Creator week','主播嘉年华')
+  .replace('Whale VIP gala','超级大R盛典')
+  .replace('VIP festival','贵宾节')
+  .replace('Esports watch party','电竞观赛派对')
+  .replace('Esports world final','电竞全球总决赛')
+  .replace('Double rewards week','双倍奖励周')
+  .replace('Returning player pass','回归玩家通行证')
+  .replace('Year-end gift festival','年终礼物节')
+  .replace('Quick start','快速上手')
+  .replace('Guild beacon','公会信标')
+  .replace('Market tab','市场页签')
+  .replace('Season journal','赛季手账')
+  .replace('Daily chest','每日宝箱')
+  .replace('Alliance store','联盟商店')
+  .replace('Fast checkout','快速支付')
+  .replace('Express pay','一键快捷结账')
+  .replace('Daily reminder','登录提醒')
+  .replace('Smart push','智能推送召回')
+  .replace('Early access','抢先体验')
+  .replace('Alliance perks','跨服联盟特权')
+  .replace('Welcome pack','新手礼包')
+  .replace('Starter fund','新手成长基金')
+  .replace('Pass preview','通行证预览')
+  .replace('Season milestones','赛季里程碑预览')
+  .replace('Daily streak','连续签到')
+  .replace('Streak penalty','连签惩罚机制'))
+}
+function eventDotColor(type,n){
+ if(type==='trap'||type==='out')return '#ff6b6b';
+ if(type==='fix')return '#c0fa58';
+ if(type==='ship')return '#56c4ff';
+ return color(n);
+}
+function render(){
+ const r=season.rounds[cur],rows=r.rows,alive=rows.filter(p=>!p.bankrupt),selected=rows.find(p=>p.name===picked)||rows[0],m=r.month;
+ picked=selected.name;
+ const past=season.rounds[cur-1],lead=rows[0],end=cur===season.rounds.length-1&&m===12;
+ $('seasonbadge').textContent='CEO ARENA · '+(season.season_id||'S00');
+ $('type').textContent=hasAI?tr('AI 实盘商战 · 多模型同服','AI TOURNAMENT · MULTI-MODEL'):tr('规则 Bot 表演赛 · 非模型实战','RULE BOTS ONLY · EXHIBITION');
+ if(parallel)$('type').textContent=season.historical?tr('第一季原订单重放 · 没有重新决策','S01 ORDERS · SIMULATION'):season.mock?tr('平行世界 · 模拟演练','PARALLEL · MOCK'):hasAI?tr('平行世界 · 独立经营','PARALLEL · SOLO'):tr('平行世界 · 规则 Bot','PARALLEL · RULE BOTS');
+ $('rules').textContent=tr('赛制','Rules');$('lang').textContent=tr('EN','中文');
+ $('chapter').textContent=mn(m)+' / 12   ·   '+tr(['抢占市场','增长代价','暗流涌动','终局冲刺'][Math.floor((m-1)/3)],['Land grab','Cost of growth','Pressure test','Final stretch'][Math.floor((m-1)/3)]);
+ const fallen=rows.filter(p=>p.bankrupt===m);
+ $('title').textContent=end?(alive.length?lead.name+tr(' 拿下年度冠军',' wins the season'):tr('全员破产','All studios bankrupt')):fallen.length?fallen.map(p=>p.name).join(' / ')+tr(' 资金链断裂',' run out of cash'):lead.name+(past&&past.rows[0].name!==lead.name?tr(' 逆袭登顶',' takes the lead'):tr(' 领跑，估值 '+compact(lead.value),' leads at '+compact(lead.value)));
+ $('tally').innerHTML=[[tr('存活公司','Survivors'),alive.length+' / '+rows.length],[tr('全服买量支出','Market spend'),compact(rows.filter(p=>!p.bankrupt||p.bankrupt===m).reduce((v,p)=>v+p.spend,0))],[tr('当月最高 CPI','Peak CPI'),'$'+(Math.max(...r.prices)/100).toFixed(2)]].map(([l,v])=>'<div><span class="label">'+l+'</span><b class="number">'+v+'</b></div>').join('');
+ if(parallel){
+  if(season.historical)$('title').textContent=tr('原订单重放 · ','Orders replay · ')+lead.name+tr(' 领跑',' leads');
+  const tied=alive.filter(x=>x.value===lead.value);
+  if(tied.length>1)$('title').textContent=tied.length+tr(' 家公司并列第一',' studios tied for first');
+  $('tally').innerHTML=[[tr('期末现金','Cash'),compact(selected.cash)],[tr('未来 90 天净利','90-day forecast'),compact(selected.forecast)],[tr('估值','Value'),compact(selected.value)]].map(([l,v])=>'<div><span class="label">'+l+'</span><b class="number">'+v+'</b></div>').join('');
+ }
+ $('months').innerHTML=Array.from({length:12},(_,i)=>{const avail=i<season.rounds.length;return '<button class="month '+(i===cur?'current':i<cur?'done':'')+'" '+(avail?'':'disabled')+' aria-pressed="'+(i===cur)+'">'+mn(i+1)+'</button>'}).join('');
+ Array.from($('months').children).forEach((b,i)=>{if(i<season.rounds.length)b.onclick=()=>jump(i)});
+ $('prev').disabled=cur===0;$('next').disabled=cur>=season.rounds.length-1;
+ $('ranktitle').textContent=tr('估值排名','Valuation');$('rankunit').textContent=tr('估值 / 月净收益','VALUE / NET');
+ $('ranks').innerHTML=rows.map((p,i)=>'<button class="rank '+(p.name===picked?'chosen ':'')+(p.bankrupt?'out':'')+'" style="--c:'+color(p.name)+'" data-n="'+p.name+'"><div class="rankno">'+String(p.place||i+1).padStart(2,'0')+'</div>'+bot(p.name,33)+'<span><b>'+p.name+'</b><small>'+esc(subtitle(p.name))+'</small></span>'+(p.bankrupt?'<span class="stamp">BANKRUPT · '+mn(p.bankrupt)+'</span>':'<span class="number">'+compact(p.value)+'<small class="'+(p.profit<0?'neg':'pos')+'">'+(p.profit>0?'+':'')+compact(p.profit)+'</small></span>')+'</button>').join('');
+ $('ranknote').textContent=tr('点击公司切换视角。估值含未来 90 天存量玩家预期净利润。','Select a studio. Value includes 90-day expected profit from existing players.');
+ if(parallel){
+  $('rankunit').textContent=season.historical?tr('估值 / 原名次','VALUE / S01'):tr('估值 / 月净收益','VALUE / NET');
+  if(season.historical)rows.forEach((p,i)=>{const v=$('ranks').children[i].querySelector('.number small');if(v){v.textContent=tr('同服第 ','S01 #')+p.shared_rank+(en?'':' 名'); v.className=p.shared_rank>i+1?'pos':p.shared_rank<i+1?'neg':''}});
+  $('ranknote').textContent=season.historical?tr('使用第一季的历史决策。发言和复盘属于原赛季，平行估值为离线模拟。','Original decisions, quotes and memos from S01. Parallel values are simulated.'):tr('每家独立经营，市场条件相同。排名与发言只给观众看。','Independent markets. Only spectators see ranks and statements.');
+ }
+ $('trendtitle').textContent=tr('公司走势','Studio history');
+ tabs('metrics',[['value',tr('估值','Value')],['cash',tr('现金','Cash')],['profit',tr('净收益','Net')]],metric,v=>{metric=v;render()});
+ $('key').innerHTML='<i style="background:'+color(picked)+'"></i>'+picked+' · '+mn(selected.bankrupt||m)+'<b class="number">'+money(selected[metric])+'</b>';chart();
+ $('heattitle').textContent=tr('获客战场 · 单价','Acquisition · CPI');
+ if(parallel)$('heattitle').textContent=tr('独立市场 · 首档 CPI','Private supply · first tier');
+ $('legend').innerHTML=tr('低','Low')+'<i></i>'+tr('高','High');
+ let h='<div></div>'+[tr('A 社交','A Social'),tr('B 搜索','B Search'),tr('C 激励','C Reward')].map(v=>'<span class="label">'+v+'</span>').join('');
+ for(let i=0;i<12;i++){
+  const price=r.prices[i],delta=past?price/past.prices[i]-1:null;
+  if(i%3===0)h+='<span class="label country">'+season.cells[i].slice(0,2)+'</span>';
+  h+='<button data-cell="'+i+'" class="cell '+(cell===i?'selected':'')+'" style="background:color-mix(in srgb,#cb4b24 '+Math.min(100,Math.round(100*price/Math.max(...r.prices)))+'%, #1c3245)"><b>$'+(price/100).toFixed(2)+'</b><small>'+(delta===null?'—':(delta>=0?'↑ ':'↓ ')+pct(Math.abs(delta)))+'</small></button>'
+ }
+ $('heat').innerHTML=h;
+ for(let b of $('heat').querySelectorAll('button'))b.onclick=()=>{cell=+b.dataset.cell;render()};
+ $('marketinfo').textContent=season.cells[cell]+'  ·  '+tr('成交 / 供应 ','Sold / supply ')+num(parallel?(selected.bankrupt&&selected.bankrupt<m?0:selected.by_market[cell]):r.sold[cell])+' / '+num(r.capacity[cell])+'  ·  '+picked+' '+tr('预算 ','bid ')+(selected.bankrupt&&selected.bankrupt<m?'—':money(selected.decision.bids[season.cells[cell]]));
+ if(parallel){
+  $('marketinfo').innerHTML+='<br>'+tr('三档单价 ','Tier prices ')+r.tiers.map(t=>'$'+(t[cell]/100).toFixed(2)).join(' / ')+tr(' · 每档 ',' · Units per tier ')+num(r.capacity[cell]/3)
+ }else if(!selected.bankrupt||selected.bankrupt===m){
+  const other=selected.price_without[cell],fall=r.prices[cell]-other;
+  $('marketinfo').innerHTML+='<br><span style="color:#e6ecf6">'+tr('撤掉 '+picked+' 的出价，CPI 为 ','Without '+picked+' bidding, CPI would be ')+'$'+(other/100).toFixed(2)+'</span> <b class="pos">−$'+(fall/100).toFixed(2)+'</b>'
+ }
+ $('desktitle').textContent=tr('总裁办公室','CEO desk');
+ tabs('mode',[['press',tr('公开发言','Public')],['memo',tr('机密复盘','Private')]],privateView?'memo':'press',v=>{privateView=v==='memo';render()});
+ const p=selected;
+ if(season.historical)$('desktitle').textContent=tr('原赛季发言','S01 archive');
+ const hasSql=p.telemetry&&p.telemetry.queries&&p.telemetry.queries.length>0;
+ const sqlBtn=hasSql?'<button class="smallbtn" id="sqllog">SQL ('+p.telemetry.queries_used+') ↗</button>':'';
+ $('desk').innerHTML='<div class="avatarhead">'+bot(p.name,45)+'<div><b style="color:'+color(p.name)+'">'+p.name+'</b><div class="muted">'+(p.bankrupt?'BANKRUPT · '+mn(p.bankrupt):esc(subtitle(p.name)))+'</div></div><div class="deskbtns">'+sqlBtn+'<button class="smallbtn" id="audit">'+tr('查账 ↗','Ledger ↗')+'</button></div></div><div class="quote '+(privateView?'private':'')+'">'+say(p,privateView)+'</div><div class="kpis">'+[[tr('期末现金','Cash'),money(p.cash)],[tr('月活玩家','MAU'),num(p.mau)],[tr('当月流水','Gross'),compact(p.gross)],[tr('买量支出','Ad spend'),compact(p.spend)]].map(([k,v])=>'<div><span class="label">'+k+'</span><b class="number">'+v+'</b></div>').join('')+'</div>';
+ if(parallel){
+   const reference=rows.find(x=>x.name==='Auto');
+   const delta=season.historical?p.value-p.shared_value:reference?p.value-reference.value:null;
+   if(delta!==null)$('desk').querySelector('.kpis').innerHTML+='<div><span class="label">'+(season.historical?tr('同服估值','Shared value'):tr('基准估值','Auto value'))+'</span><b class="number">'+compact(p.value-delta)+'</b></div><div><span class="label">'+tr('估值差额','Difference')+'</span><b class="number '+(delta>=0?'pos':'neg')+'">'+(delta>0?'+':'')+compact(delta)+'</b></div>';
+ }
+ $('audit').onclick=()=>showLedger(p);
+ if($('sqllog'))$('sqllog').onclick=()=>showSQL(p);
+ $('wall').innerHTML=rows.filter(x=>x.name!==picked&&(!x.bankrupt||x.bankrupt===m)).map(x=>'<button class="statement post" data-n="'+x.name+'">'+bot(x.name,28)+'<div><b style="color:'+color(x.name)+'">'+x.name+'</b><span>'+say(x)+'</span></div></button>').join('');
+ $('newstitle').textContent=tr('本月战报','Monthly moves');$('newsmonth').textContent=mn(m);
+ $('news').innerHTML=r.news.map(([n,t,msg,v])=>'<button class="event '+t+'" data-n="'+n+'"><i style="background:'+eventDotColor(t,n)+'"></i><span><b>'+n+'</b> · '+translateEvent(msg)+'</span><span class="number '+(v<0?'neg':'pos')+'">'+(v===null?'':compact(v))+'</span></button>').join('');
+ document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{picked=b.dataset.n;render();if(innerWidth<661)$('desktitle').scrollIntoView({block:'center'})});
+ $('foot').textContent=tr('赛后全知视角 · ← → 切换月份 · 空格播放','Post-game observer view · Arrow keys to seek · Space to play');
+ $('seed').textContent=(season.season_id||'S00')+' · SEED '+season.seed+' · 12 × 30 DAYS';
+}
+function showLedger(p){
+ pause();$('detail').innerHTML='<div class="eyebrow">'+p.name+' / '+mn(p.bankrupt||cur+1)+'</div><h2>'+tr('现金对账','Cash reconciliation')+'</h2>'+[[tr('期初现金','Opening cash'),p.cash-p.profit],[tr('流水','Gross'),p.gross],[tr('退款','Refunds'),-p.refund],[tr('平台费','Platform fees'),-p.fee],[tr('运营成本','Operations'),-p.overhead],[tr('研发与活动','Product & campaigns'),-p.cost],[tr('买量','Acquisition'),-p.spend],[tr('期末现金','Closing cash'),p.cash],[tr('未来 90 天预期净利润','90-day forecast'),p.forecast],[tr('估值','Value'),p.value]].map(([k,v])=>'<p class="line">'+k+'<b class="number">'+money(v)+'</b></p>').join('')+'<hr><p>'+tr('实验','Trial')+' · '+esc(p.experiment||'—')+' / '+p.decision.experiment+'</p><p>'+tr('运营提案','Offer')+' · '+esc(p.offer_name||'—')+' / '+(p.decision.approve?tr('批准','Approved'):tr('拒绝/无','Declined/None'))+'</p><p>'+tr('未修复故障','Unresolved incidents')+' · '+(p.open_issues.join(', ')||'—')+'</p>';$('info').showModal()
+}
+function showSQL(p){
+ pause();const t=p.telemetry||{};
+ const meta='<p class="line"><span>'+tr('模型 / 强度','Model / Effort')+'</span><b class="number">'+esc(t.model||p.name)+' ('+esc(t.effort||'-')+')</b></p>'
+  +'<p class="line"><span>'+tr('查询次数 / 耗时','Queries / Time')+'</span><b class="number">'+(t.queries_used||0)+' / 10 · '+(t.elapsed_s||0)+'s</b></p>'
+  +(t.cost_usd?'<p class="line"><span>'+tr('API 费用','API Cost')+'</span><b class="number">$'+Number(t.cost_usd).toFixed(4)+'</b></p>':'')
+  +(t.fallback_used?'<p class="errtag">⚠️ '+tr('本回合提交校验失败，已自动回退保守策略','Decision validation failed; fell back to hold cash')+'</p>':'');
+ const qhtml=(t.queries||[]).map(q=>'<div class="sqlbox"><div class="sqlmeta"><span>SQL #'+q.i+'</span><span class="'+(q.ok?'oktag':'errtag')+'">'+(q.ok?('OK · '+q.rows+' rows'):('ERR · '+esc(q.err)))+'</span></div><pre>'+esc(q.sql)+'</pre></div>').join('');
+ $('detail').innerHTML='<div class="eyebrow">'+p.name+' / '+mn(p.bankrupt||cur+1)+' · SQL AUDIT</div><h2>'+tr('SQL 侦探记录','SQL Detective Log')+'</h2>'+meta+(qhtml||'<p>'+tr('本回合无 SQL 查询。','No SQL queries recorded.')+'</p>');
+ $('info').showModal();
+}
+function pause(){clearInterval(timer);timer=null;$('play').textContent='▶'}
+function jump(i){cur=Math.min(season.rounds.length-1,Math.max(0,i));render();if(cur===season.rounds.length-1)pause()}
+function play(){if(timer){pause();return}if(cur===season.rounds.length-1)jump(0);$('play').textContent='Ⅱ';timer=setInterval(()=>jump(cur+1),3600/speed)}
+$('play').onclick=play;$('reset').onclick=()=>{pause();jump(0)};$('prev').onclick=()=>jump(cur-1);$('next').onclick=()=>jump(cur+1);
+$('speed').onclick=()=>{speed=speed===4?1:speed*2;$('speed').textContent=speed+'×';if(timer){pause();play()}};
+$('lang').onclick=()=>{en=!en;render()};
+$('rules').onclick=()=>{pause();$('detail').innerHTML=tr('<h2>赛制说明</h2><p>10 家公司，各有 100 万美元和相同的 5 万名存量玩家。每回合 30 天，每家有 2 个行动点，最多执行 10 次只读 SQL 查询。</p><p>12 个细分市场同时竞价。需求越旺，获客成本 CPI 越高。成交只按整人扣款。每次修复花 1 点和 1 万美元，发布实验花 1 点和 2 万美元。</p><p>月末现金低于零即破产出局。存活公司按期末现金加存量玩家未来 90 天预期净利润排名。出局公司按退场时间排序。</p><p>公开发言会登上行业月报供所有对手阅读；私密复盘、故障与 SQL 侦探记录仅在赛后观众回放中可见。</p>','<h2>Game rules</h2><p>Ten studios each start with $1M and 50,000 legacy players. Spend two action points and up to 10 read-only SQL queries per 30-day turn.</p><p>Twelve markets clear simultaneously. Crowding pushes uniform CPI up. Only whole installs are billed. A repair costs 1 point and $10k; shipping an experiment costs 1 point and $20k.</p><p>Negative closing cash triggers bankruptcy. Survivors rank by cash plus 90-day expected net profit on current users. Later exits outrank earlier exits.</p><p>Public statements enter next month\'s bulletin; private memos, incidents, and SQL logs are revealed post-game.</p>');$('info').showModal()};
+if(parallel)$('rules').onclick=()=>{
+ pause();$('detail').innerHTML=tr('<h2>平行世界经营赛</h2><p>每家公司拥有相同且彼此独立的 12 个市场。每月报价预先公布，买完一档后下一档更贵，买不到的部分不扣钱。对手无法影响你的报价和库存。</p><p>期末估值等于现金加存量用户未来 90 天预期净利润，已扣除三个月固定开支。月末现金为负则破产。排名和发言只对观众开放。</p>','<h2>Parallel worlds</h2><p>Independent copies of the same market. Each tier of inventory has a posted price. Only delivered units are billed. Competitors never affect supply, prices or messages.</p><p>Survivors rank by closing cash plus the 90-day forecast on existing players after costs. Negative month-end cash eliminates a studio.</p>');$('info').showModal()
+};
+document.addEventListener('keydown',e=>{if($('info').open||e.target.closest('button')&&e.code==='Space')return;if(e.key==='ArrowLeft')jump(cur-1);if(e.key==='ArrowRight')jump(cur+1);if(e.code==='Space'){e.preventDefault();play()}if(e.key==='Home')jump(0)});
+render();
+</script></html>

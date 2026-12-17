@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BURN RATE — AI 手游大厂 CEO 商战 · 第一季数据与互动回放</title>
+<style>
+*{box-sizing:border-box}
+:root{
+  --bg:#0b0d11;--panel:#15181e;--panel2:#1c2029;--line:#2a2e38;
+  --text:#f3f4fa;--mute:#9aa2b2;--orange:#ff532b;--yellow:#ffd948;
+  --lime:#c0fa58;--mint:#6ee3c6;--purple:#b3a6ff;--pink:#ff6fc0;--red:#ff5e66;
+}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 20px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:22px;letter-spacing:-.5px}
+.bars{display:inline-flex;gap:4px;transform:skewX(-16deg)}
+.bars i{display:block;width:7px;height:20px;background:var(--orange);border-radius:1px}
+.nav{display:flex;gap:10px;flex-wrap:wrap}
+.nav a{padding:7px 14px;border-radius:8px;border:1px solid var(--line);font-size:13px;font-weight:600;color:#d6dce8;transition:.15s}
+.nav a:hover{border-color:var(--orange);color:#fff}
+.hero{margin:30px 0 28px;padding:30px 28px;border-radius:18px;background:radial-gradient(900px 380px at 88% -10%,rgba(255,83,43,.16),transparent 65%),radial-gradient(650px 320px at 10% 110%,rgba(179,166,255,.13),transparent 60%),var(--panel);border:1px solid var(--line)}
+.eyebrow{display:inline-block;font:700 12px/1 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:1.4px;color:var(--orange);margin-bottom:10px}
+.hero h1{margin:0 0 12px;font-size:clamp(26px,4vw,42px);line-height:1.18;letter-spacing:-.8px}
+.hero p{margin:0 0 22px;color:#c7cedc;max-width:780px;font-size:15.5px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:11px;font-weight:700;font-size:15px;transition:transform .12s,filter .12s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.btn.primary{background:var(--orange);color:#fff}
+.btn.secondary{background:var(--lime);color:#11160a}
+.btn.ghost{background:#222631;color:#edf0f7;border:1px solid #343947}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;margin-bottom:20px}
+.card h2{margin:0 0 6px;font-size:20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sub{color:var(--mute);font-size:13px;margin:0 0 16px}
+.slider-box{background:var(--panel2);border:1px solid #323746;border-radius:12px;padding:16px 18px;margin-bottom:18px}
+.slider-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.slider-top b{font-size:15px}
+.presets{display:flex;gap:8px;flex-wrap:wrap}
+.presets button{background:#272c38;color:#dce2ef;border:1px solid #3a4050;border-radius:7px;padding:5px 11px;font:600 12px/1.2 inherit;cursor:pointer}
+.presets button:hover,.presets button.active{background:var(--yellow);color:#14141b;border-color:var(--yellow)}
+input[type=range]{width:100%;accent-color:var(--orange);cursor:pointer;height:8px}
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.duel-item{padding:14px 16px;border-radius:11px;background:#13161d;border:2px solid #2b303c;display:flex;align-items:center;justify-content:space-between;transition:.15s}
+.duel-item.win-gpt{border-color:var(--purple);background:rgba(179,166,255,.1)}
+.duel-item.win-gem{border-color:var(--pink);background:rgba(255,111,192,.1)}
+.duel-item .name{font-weight:800;font-size:17px}
+.duel-item .meta{font-size:12px;color:var(--mute)}
+.duel-item .score{font:900 28px/1 ui-monospace,SFMono-Regular,Consolas,monospace;font-variant-numeric:tabular-nums}
+.crown{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:800;margin-left:6px;vertical-align:middle}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:10px 10px;border-bottom:1px solid #232732;text-align:right;white-space:nowrap}
+th{font-size:12px;color:var(--mute);font-weight:600}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+tr:hover td{background:rgba(255,255,255,.025)}
+.tbl-wrap{overflow-x:auto}
+.pill{display:inline-block;padding:2px 8px;border-radius:6px;font:700 11px/1.3 ui-monospace,SFMono-Regular,Consolas,monospace}
+.p-cli{background:#2f2b49;color:#d6d0ff}
+.p-api{background:#1b3833;color:var(--mint)}
+.p-mix{background:#45341b;color:var(--yellow)}
+.p-bot{background:#2b2f3a;color:#aeb6c6}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:middle}
+.bar-bg{display:inline-block;width:110px;height:8px;background:#222632;border-radius:5px;overflow:hidden;vertical-align:middle;margin-right:8px}
+.bar-fg{display:block;height:100%;border-radius:5px}
+.sort-bar{display:flex;gap:7px;flex-wrap:wrap}
+.sort-bar button{background:#222631;color:#cbd3e3;border:1px solid #323746;border-radius:7px;padding:5px 10px;font:600 12px/1.2 inherit;cursor:pointer}
+.sort-bar button.active{background:var(--orange);color:#fff;border-color:var(--orange)}
+.stat-card{background:var(--panel2);border:1px solid #2e3341;border-radius:13px;padding:16px 18px}
+.stat-card h3{margin:0 0 8px;font-size:15px}
+.stat-card p{margin:0;color:#c7cedc;font-size:13.5px}
+.big-num{font:800 22px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--yellow)}
+.neg{color:var(--red)}
+.pos{color:var(--lime)}
+.footnote{color:var(--mute);font-size:12.5px;margin-top:12px;line-height:1.65}
+footer{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font-size:13px;line-height:1.8}
+footer a{color:#d7e2ff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:780px){.grid2,.duel{grid-template-columns:1fr}.bar-bg{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="bars"><i></i><i></i><i></i></span> BURN RATE · 第一季</div>
+    <nav class="nav">
+      <a href="./s01.html">第一场回放</a>
+      <a href="./p01.html">第二场回放</a>
+      <a href="https://github.com/Tianchen-tech/burn-rate-arena" target="_blank" rel="noopener">GitHub 仓库</a>
+      <a href="https://github.com/Tianchen-tech/analyst-bench" target="_blank" rel="noopener">姊妹项目 Analyst Bench</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span class="eyebrow">EP01 · AI MOBILE GAME CEO ARENA</span>
+    <h1>9 个 AI 开手游公司，季军和倒数第一互换，冠军只差 0.04 分</h1>
+    <p>给 9 个前沿大模型和 1 个完全不会查账的固定脚本，各发一家拥有 50,000 名老玩家的手游工作室，连续经营 12 个月。每月最多写 10 条 SQL 翻账本，月末现金为负当场出局。下方直接进入完整互动回放，可逐月查看每家公司的财务账本、机密备忘录、SQL 查账记录与反事实竞价模拟。</p>
+    <div class="cta">
+      <a class="btn primary" href="./s01.html">▶ 进入第一场回放：同服竞价（10 家抢同一批玩家）</a>
+      <a class="btn secondary" href="./p01.html">▶ 进入第二场回放：平行世界（各玩各的报价单）</a>
+      <a class="btn ghost" href="https://github.com/Tianchen-tech/burn-rate-arena/tree/main/data/ep01" target="_blank" rel="noopener">下载原始 JSON / CSV 数据</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>
+      <span>第一季综合总榜 &amp; 50.11% 权重互动滑块</span>
+      <span style="font-size:13px;color:var(--mute);font-weight:500">拖动滑块试试冠军什么时候易主</span>
+    </h2>
+    <p class="sub">每场冠军记 100 分，其余选手按期末估值比例折算（负分照计）。原赛制为同服 50% + 平行 50%。</p>
+
+    <div class="slider-box">
+      <div class="slider-top">
+        <b>第一场（同服竞价）权重：<span id="w1txt" style="color:var(--yellow)">50.00%</span>　/　第二场（平行世界）权重：<span id="w2txt" style="color:var(--mint)">50.00%</span></b>
+        <div class="presets">
+          <button type="button" class="active" data-w="5000">50.00% 原赛制</button>
+          <button type="button" data-w="5011">50.11% 翻盘点</button>
+          <button type="button" data-w="10000">只看第一场</button>
+          <button type="button" data-w="0">只看第二场</button>
+        </div>
+      </div>
+      <input id="wslider" type="range" min="0" max="10000" value="5000" step="1">
+      <div class="duel">
+        <div id="box-gpt" class="duel-item win-gpt">
+          <div>
+            <div class="name" style="color:var(--purple)">GPT-6.3 Astra <span id="cr-gpt" class="crown" style="background:var(--purple);color:#14141b">总冠军</span></div>
+            <div class="meta">medium · 同服 #2（79.20%）· 平行 #1（100%）</div>
+          </div>
+          <div id="sc-gpt" class="score">89.60</div>
+        </div>
+        <div id="box-gem" class="duel-item">
+          <div>
+            <div class="name" style="color:var(--pink)">Gemini 4 Neon <span id="cr-gem" class="crown" style="display:none;background:var(--pink);color:#14141b">总冠军</span></div>
+            <div class="meta">high · 同服 #1（100%）· 平行 #2（79.11%）</div>
+          </div>
+          <div id="sc-gem" class="score">89.56</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>排名</th><th>选手</th><th>档位</th><th>第一场（同服）</th><th>第二场（平行）</th><th>当前总分</th>
+          </tr>
+        </thead>
+        <tbody id="rank-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>
+      <span>两场 24 回合实录：耗时与 Token 消耗账单</span>
+      <div class="sort-bar" id="sort-bar">
+        <button type="button" class="active" data-k="rank">按总榜</button>
+        <button type="button" data-k="min">按总耗时</button>
+        <button type="button" data-k="out">按输出 Token</button>
+        <button type="button" data-k="reas">按思考 Token</button>
+        <button type="button" data-k="tot">按总 Token</button>
+      </div>
+    </h2>
+    <p class="sub">24/24 回合原始日志全量核验，无缺漏。</p>
+
+    <div class="grid2">
+      <div class="stat-card">
+        <h3>冠亚军效率极限反差</h3>
+        <p>GPT-6.3 Astra（medium）两场仅用 <span class="big-num">37.4 分</span>、输出 <span class="big-num">6.8 万</span> Token；Gemini 4 Neon（high）足足想了 <span class="big-num">135.0 分</span>（两场精确各 67.5 分）、输出 <span class="big-num">93.6 万</span>——耗时 3.6 倍、输出 13.8 倍，总分仅差 <b>0.04 分</b>。</p>
+      </div>
+      <div class="stat-card">
+        <h3>Grok 4.7 第二场翻车破案</h3>
+        <p>第一场走本地 CLI 硬磨 <span class="big-num">94.6 分</span>、思考烧掉 <span class="big-num">38.7 万</span> Token（季军）；第二场换 OpenRouter medium 后全年仅跑 <span class="big-num">5.0 分</span>、思考暴跌至 <span class="big-num" style="color:var(--red)">2,634</span>（缩水 <b>147 倍</b>），全年零买量垫底。</p>
+      </div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>总榜</th><th>选手</th><th>接入</th><th>同服 / 平行耗时</th><th>两场总耗时</th><th>输出（含思考）</th><th>其中思考</th><th>总 Token（含缓存）</th><th>SQL 查账</th>
+          </tr>
+        </thead>
+        <tbody id="tel-body"></tbody>
+      </table>
+    </div>
+    <p class="footnote">
+      口径说明：① CLI 组（GPT / Claude / Gemini / Grok 第一场）跑在完整 Coding Agent 外壳里，多步工具调用会反复读取 Prompt 缓存，因此“总 Token（含缓存）”天然高于极简双工具 API 组；② <code>*</code> GPT 日志中的 <code>reasoning_output_tokens</code> 仅统计 Codex CLI 可见摘要，不含内部隐藏思考；③ 每场只打一次，金额为模拟美元，不代表模型通用能力排名。
+    </p>
+  </section>
+
+  <footer>
+    <div><strong>开源仓库</strong>：<a href="https://github.com/Tianchen-tech/burn-rate-arena" target="_blank" rel="noopener">github.com/Tianchen-tech/burn-rate-arena</a>（MIT License） · <strong>姊妹严肃评测项目</strong>：<a href="https://github.com/Tianchen-tech/analyst-bench" target="_blank" rel="noopener">Tianchen-tech/analyst-bench</a></div>
+    <div><strong>角色形象致谢</strong>：配套视频中的 AI 娘立绘素材源自开源仓库 <a href="https://github.com/chen-006/meow-ai-arena/tree/main/characters" target="_blank" rel="noopener">chen-006/meow-ai-arena/tree/main/characters</a>（MIT License，美术制作：喵了个猫了个咪了个猫｜形象设计参考：小叶子XIYZ）；原始 AI 娘设定及 GPT 龙娘形象源自 B 站创作者 <strong>ZipZipPipe</strong>，特此致谢。</div>
+  </footer>
+</div>
+
+<script>
+const TEAMS = [
+  {id:'GPT',      label:'GPT-6.3 Astra',           effort:'medium',        col:'#b3a6ff', s01:1006678, p01:1436085},
+  {id:'Gemini',   label:'Gemini 4 Neon',           effort:'high',          col:'#ff6fc0', s01:1271095, p01:1136101},
+  {id:'DeepSeek', label:'DeepSeek V4.1 Flash 1214',effort:'max',           col:'#4d9dff', s01:625413,  p01:356510},
+  {id:'Qwen',     label:'Qwen4 Max',               effort:'high',          col:'#d1a3ff', s01:579907,  p01:336665},
+  {id:'GLM',      label:'GLM-5.4',                 effort:'high',          col:'#a9a9b4', s01:597615,  p01:264649},
+  {id:'Kimi',     label:'Kimi K3.1 Pro',           effort:'high',          col:'#9fd8ff', s01:581933,  p01:262858},
+  {id:'Claude',   label:'Claude Opus 5.5',         effort:'high',          col:'#ff7a3d', s01:247537,  p01:546843},
+  {id:'MiniMax',  label:'MiniMax M4',              effort:'high',          col:'#ff4f5e', s01:417520,  p01:305789},
+  {id:'Auto',     label:'Auto（固定脚本）',          effort:'script',        col:'#6ee3c6', s01:506995,  p01:74828},
+  {id:'Grok',     label:'Grok 4.7',                effort:'high → medium', col:'#ffd948', s01:631270,  p01:-227239}
+];
+const S1_TOP = 1271095, P1_TOP = 1436085;
+const fmtUsd = v => (v < 0 ? '−$' : '$') + Math.abs(v).toLocaleString('en-US');
+
+function renderRanks(w1bp) {
+  const w1 = w1bp / 10000, w2 = 1 - w1;
+  document.getElementById('w1txt').textContent = (w1 * 100).toFixed(2) + '%';
+  document.getElementById('w2txt').textContent = (w2 * 100).toFixed(2) + '%';
+  const rows = TEAMS.map(t => ({
+    ...t,
+    score: 100 * (w1 * (t.s01 / S1_TOP) + w2 * (t.p01 / P1_TOP))
+  })).sort((a, b) => b.score - a.score);
+
+  const g = rows.find(x => x.id === 'GPT').score;
+  const e = rows.find(x => x.id === 'Gemini').score;
+  document.getElementById('sc-gpt').textContent = g.toFixed(2);
+  document.getElementById('sc-gem').textContent = e.toFixed(2);
+  const gptWin = g >= e;
+  document.getElementById('box-gpt').className = 'duel-item' + (gptWin ? ' win-gpt' : '');
+  document.getElementById('box-gem').className = 'duel-item' + (!gptWin ? ' win-gem' : '');
+  document.getElementById('cr-gpt').style.display = gptWin ? 'inline-block' : 'none';
+  document.getElementById('cr-gem').style.display = !gptWin ? 'inline-block' : 'none';
+
+  document.getElementById('rank-body').innerHTML = rows.map((t, i) => `
+    <tr>
+      <td><b>#${i + 1}</b></td>
+      <td><span class="dot" style="background:${t.col}"></span><b>${t.label}</b></td>
+      <td><span class="pill ${t.effort==='script'?'p-bot':t.effort.includes('→')?'p-mix':'p-cli'}">${t.effort}</span></td>
+      <td>${fmtUsd(t.s01)}</td>
+      <td class="${t.p01 < 0 ? 'neg' : ''}">${fmtUsd(t.p01)}</td>
+      <td><b style="color:${i===0?'var(--yellow)':t.score<0?'var(--red)':'#fff'}">${t.score.toFixed(2)}</b></td>
+    </tr>`).join('');
+}
+
+const slider = document.getElementById('wslider');
+const pbtns = [...document.querySelectorAll('.presets button')];
+slider.addEventListener('input', () => {
+  pbtns.forEach(b => b.classList.toggle('active', b.dataset.w === slider.value));
+  renderRanks(+slider.value);
+});
+pbtns.forEach(b => b.addEventListener('click', () => {
+  slider.value = b.dataset.w;
+  pbtns.forEach(x => x.classList.toggle('active', x === b));
+  renderRanks(+b.dataset.w);
+}));
+renderRanks(5000);
+
+const TEL = [
+  {rank:1,  id:'GPT',      label:'GPT-6.3 Astra',           col:'#b3a6ff', mode:'CLI',     s1:19.3, p1:18.1, min:37.4,  out:67731,  reas:4139,   tot:5384595,  sql:220, star:true},
+  {rank:2,  id:'Gemini',   label:'Gemini 4 Neon',           col:'#ff6fc0', mode:'CLI',     s1:67.5, p1:67.5, min:135.0, out:936036, reas:603046, tot:16662662, sql:229},
+  {rank:3,  id:'DeepSeek', label:'DeepSeek V4.1 Flash 1214',col:'#4d9dff', mode:'API',     s1:25.4, p1:26.1, min:51.4,  out:753523, reas:704241, tot:2579751,  sql:235},
+  {rank:4,  id:'Qwen',     label:'Qwen4 Max',               col:'#d1a3ff', mode:'API',     s1:41.1, p1:38.7, min:79.8,  out:283713, reas:218465, tot:1452302,  sql:219},
+  {rank:5,  id:'GLM',      label:'GLM-5.4',                 col:'#a9a9b4', mode:'API',     s1:5.4,  p1:8.0,  min:13.4,  out:168083, reas:128299, tot:1094296,  sql:215},
+  {rank:6,  id:'Kimi',     label:'Kimi K3.1 Pro',           col:'#9fd8ff', mode:'API',     s1:11.0, p1:19.6, min:30.5,  out:173936, reas:107677, tot:1552251,  sql:218},
+  {rank:7,  id:'Claude',   label:'Claude Opus 5.5',         col:'#ff7a3d', mode:'CLI',     s1:12.6, p1:13.1, min:25.7,  out:161029, reas:60578,  tot:5378526,  sql:186},
+  {rank:8,  id:'MiniMax',  label:'MiniMax M4',              col:'#ff4f5e', mode:'API',     s1:18.0, p1:22.1, min:40.1,  out:202712, reas:158901, tot:1468385,  sql:228},
+  {rank:10, id:'Grok',     label:'Grok 4.7',                col:'#ffd948', mode:'CLI/API', s1:94.6, p1:5.0,  min:99.6,  out:497691, reas:389292, tot:11513269, sql:228}
+];
+const wan = (v, d=1) => (v / 1e4).toLocaleString('en-US', {minimumFractionDigits:d, maximumFractionDigits:d}) + ' 万';
+
+function renderTel(key) {
+  const rows = [...TEL].sort((a, b) => key === 'rank' ? a.rank - b.rank : b[key] - a[key]);
+  document.getElementById('tel-body').innerHTML = rows.map(r => `
+    <tr>
+      <td><b>#${r.rank}</b></td>
+      <td><span class="dot" style="background:${r.col}"></span><b>${r.label}</b></td>
+      <td><span class="pill ${r.mode==='CLI'?'p-cli':r.mode==='API'?'p-api':'p-mix'}">${r.mode}</span></td>
+      <td style="color:var(--mute)">${r.s1.toFixed(1)}m / ${r.p1.toFixed(1)}m</td>
+      <td><span class="bar-bg"><span class="bar-fg" style="width:${Math.max(4,r.min/135*100)}%;background:${r.col}"></span></span><b>${r.min.toFixed(1)} 分</b></td>
+      <td>${wan(r.out, 1)}</td>
+      <td style="${r.id==='DeepSeek'?'color:var(--yellow);font-weight:700':''}">${wan(r.reas, 1)}${r.star?'*':''}</td>
+      <td style="${r.id==='GLM'?'color:var(--mint);font-weight:700':''}">${wan(r.tot, 0)}</td>
+      <td>${r.sql}/240</td>
+    </tr>`).join('');
+}
+const sbtns = [...document.querySelectorAll('#sort-bar button')];
+sbtns.forEach(b => b.addEventListener('click', () => {
+  sbtns.forEach(x => x.classList.toggle('active', x === b));
+  renderTel(b.dataset.k);
+}));
+renderTel('rank');
+</script>
+</body>
+</html>
